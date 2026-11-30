@@ -1,0 +1,2 @@
+ABC123,alumno,0,11
+DEF123,alumno,1,102
