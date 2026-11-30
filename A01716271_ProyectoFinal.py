@@ -168,7 +168,7 @@ def retirar_vehiculo():
         vehiculos.pop(placa)
         
         #liberamos el espacio
-        if estacionamiento != None and espacio != None #Aseguramiento de que no esté lleno
+        if estacionamiento != None and espacio != None: #Aseguramiento de que no esté lleno
             estacionamientos[estacionamiento].append(espacio)
             print("El espacio", espacio, "está disponible nuevamente.")
             
