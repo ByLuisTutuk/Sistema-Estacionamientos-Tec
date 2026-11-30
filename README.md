@@ -102,7 +102,7 @@ También es necesario mantener los archivos A01716271_ProyectoFinal.py, bibliote
 
 Para ejecutar el programa:
 
-python A01716271_AP3.py
+python A01716271_ProyectoFinal.py
 
 Tomar en cuenta que los archivos "A01716271_AP2" y "A01716271_AP3" son avances premilinares del proyecto y no la versión final.
 
